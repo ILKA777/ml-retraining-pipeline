@@ -1,0 +1,1 @@
+{"algo": "LGBMClassifier", "bootstrap": false, "n_rows": 114, "cv_auc": 0.99, "cv_accuracy": 0.9117, "cv_recall": 0.9178, "cv_precision": 0.9444, "cv_f1": 0.9279}

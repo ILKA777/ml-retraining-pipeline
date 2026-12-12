@@ -1,0 +1,10 @@
+.env
+__pycache__/
+mlruns/
+mlartifacts/
+mlflow.db
+airflow_home/
+models/*.pkl
+logs/*.log
+.DS_Store
+*.log

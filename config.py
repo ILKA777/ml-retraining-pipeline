@@ -1,0 +1,15 @@
+import os
+from dotenv import load_dotenv
+load_dotenv()
+MLFLOW_URI = os.getenv("MLFLOW_TRACKING_URI")
+EXPERIMENT = os.getenv("MLFLOW_EXPERIMENT")
+MODEL_NAME = os.getenv("MODEL_NAME")
+PSI_THRESHOLD = float(os.getenv("PSI_THRESHOLD", 0.2))
+MIN_AUC = float(os.getenv("MIN_AUC_FOR_STAGING", 0.9))
+REF = os.getenv("REFERENCE_PATH")
+CUR = os.getenv("CURRENT_PATH")
+AB_LOG = os.getenv("AB_LOG_PATH")
+TARGET = os.getenv("TARGET", "target")
+B_SHARE = float(os.getenv("TRAFFIC_B_SHARE", 0.3))
+CUR_TRAIN = os.getenv("CURRENT_TRAIN_PATH")
+CUR_LIVE = os.getenv("CURRENT_LIVE_PATH")
